@@ -1,0 +1,18 @@
+name: avash run
+on:
+  schedule:
+    - cron: '0 0 * * *'
+      timezone: Asia/Seoul
+  workflow_dispatch:
+
+jobs:
+  shift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: gymynnym/avash@v0.1.1
+        with:
+          access-token: ${{ secrets.GRAVATAR_ACCESS_TOKEN }}
+          email: ${{ secrets.GRAVATAR_EMAIL }}
+          config: avash.toml
+          avatar-dir: ./avatars

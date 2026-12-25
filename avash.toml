@@ -1,0 +1,18 @@
+timezone = "Asia/Seoul"
+default_avatar = "./avatars/default.png"
+
+[generate]
+base = "./avatars/default.png"
+overlay_dir = "./overlays"
+
+[event]
+priority = ["holiday", "weather"]
+
+[event.holiday]
+country = "KR"
+allowed = ["christmas"]
+
+[event.weather]
+lat = 37.5665
+lon = 126.9780
+allowed = ["rain", "snow"]
