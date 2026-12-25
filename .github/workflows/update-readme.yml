@@ -1,9 +1,10 @@
 name: Update latest posts in README
 
 on:
-  workflow_dispatch:
   schedule:
     - cron: '0 0 * * *'
+      timezone: Asia/Seoul
+  workflow_dispatch:
 
 jobs:
   update-readme:
