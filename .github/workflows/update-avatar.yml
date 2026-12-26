@@ -10,9 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: gymynnym/avash@v0.1.1
+      - uses: gymynnym/avash@v0.2.0
         with:
-          access-token: ${{ secrets.GRAVATAR_ACCESS_TOKEN }}
-          email: ${{ secrets.GRAVATAR_EMAIL }}
+          gravatar-email: ${{ secrets.GRAVATAR_EMAIL }}
+          gravatar-access-token: ${{ secrets.GRAVATAR_ACCESS_TOKEN }}
+          bluesky-identifier: ${{ secrets.BLUESKY_IDENTIFIER }}
+          bluesky-app-password: ${{ secrets.BLUESKY_APP_PASSWORD }}
           config: avash.toml
           avatar-dir: ./avatars
